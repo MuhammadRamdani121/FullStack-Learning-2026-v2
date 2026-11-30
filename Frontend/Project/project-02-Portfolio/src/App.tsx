@@ -1,5 +1,5 @@
-import Header from "./Components/layout/Header";
-import Footer from "./Components/layout/Footer";
+import Header from "./components/layout/Header";
+import Footer from "./components/layout/Footer";
 import AppRouter from "./routes/AppRouter";
 
 export default function App() {
