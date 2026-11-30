@@ -1,6 +1,7 @@
 import HeroSection from "../sections/HeroSection";
 import AboutSection from "../sections/AboutSection";
 import EducationSection from "../sections/EducationSection";
+import SkillsSection from "../sections/SkillsSection";
 
 export default function HomePage() {
   return (
@@ -12,6 +13,8 @@ export default function HomePage() {
       <AboutSection />
 
       <EducationSection />
+
+      <SkillsSection />
     </main>
   );
 }
