@@ -1,5 +1,5 @@
 /* Menggunakan theme yang telah didefinisikan */
-@import "./styles/theme.css";
+@import "./style/theme.css";
 
 /* Reset dan pengaturan dasar */
 @layer base {
