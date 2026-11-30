@@ -1,1 +1,37 @@
-@import "tailwindcss";
+/* Menggunakan theme yang telah didefinisikan */
+@import "./styles/theme.css";
+
+/* Reset dan pengaturan dasar */
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-text-primary;
+    @apply antialiased;
+    min-width: 320px;
+    margin: 0;
+  }
+
+  /* Menjaga gambar agar tidak overflow */
+  img {
+    display: block;
+    max-width: 100%;
+  }
+
+  /* Link tidak memiliki underline secara default */
+  a {
+    @apply no-underline;
+  }
+
+  /* Button mengikuti font website */
+  button {
+    font: inherit;
+    cursor: pointer;
+  }
+}
