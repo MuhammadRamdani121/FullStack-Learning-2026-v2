@@ -2,16 +2,22 @@ import { Routes, Route } from "react-router-dom";
 
 import HomePage from "../pages/HomePage";
 import ProjectsPage from "../pages/ProjectPage";
+import ProjectDetailPage from "../pages/ProjectDetailPage";
+import CertificatesPage from "../pages/CertificatesPage";
 
 export default function AppRouter() {
   return (
-    // Menentukan halaman yang ditampilkan berdasarkan URL
     <Routes>
-      {/* Route untuk Homepage */}
+      {/* Homepage */}
       <Route path="/" element={<HomePage />} />
 
-      {/* Route untuk halaman Projects & Certificates */}
+      {/* Semua Projects */}
       <Route path="/projects" element={<ProjectsPage />} />
+
+      {/* Detail Project */}
+      <Route path="/projects/:slug" element={<ProjectDetailPage />} />
+
+      <Route path="/certificates" element={<CertificatesPage />} />
     </Routes>
   );
 }

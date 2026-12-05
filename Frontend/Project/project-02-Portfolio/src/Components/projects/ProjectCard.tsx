@@ -1,5 +1,6 @@
 import type { Project } from "../../types/project";
-import { GitBranch, ExternalLink } from "lucide-react";
+import { GitBranch, ExternalLink, ArrowUpRight } from "lucide-react";
+import { Link } from "react-router-dom";
 
 interface ProjectCardProps {
   project: Project;
@@ -64,15 +65,25 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           </div>
         </div>
 
-        {/* Project Links */}
-        <div className="border-border mt-auto flex flex-wrap items-center gap-3 border-t pt-4">
+        {/* Project Actions */}
+        <div className="border-border mt-auto flex flex-wrap items-center gap-2 border-t pt-4">
+          {/* View Project */}
+          <Link
+            to={`/projects/${project.slug}`}
+            className="bg-brand hover:bg-brand-hover inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium text-white transition-colors"
+          >
+            Lihat Project
+            <ArrowUpRight size={16} />
+          </Link>
+
           {/* GitHub */}
           {project.githubUrl && (
             <a
               href={project.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="border-border text-text hover:border-brand hover:text-brand inline-flex items-center gap-2 rounded-lg border px-4 py-2 text-sm font-medium transition-colors"
+              aria-label={`View ${project.title} on GitHub`}
+              className="border-border text-text hover:border-brand hover:text-brand inline-flex items-center gap-2 rounded-lg border px-3 py-2 text-sm font-medium transition-colors"
             >
               <GitBranch size={16} />
               GitHub
@@ -85,16 +96,12 @@ export default function ProjectCard({ project }: ProjectCardProps) {
               href={project.demoUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-brand hover:bg-brand-hover inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium text-white transition-colors"
+              aria-label={`Open ${project.title} live demo`}
+              className="border-border text-text hover:border-brand hover:text-brand inline-flex items-center gap-2 rounded-lg border px-3 py-2 text-sm font-medium transition-colors"
             >
-              Live Demo
               <ExternalLink size={16} />
+              Demo
             </a>
-          )}
-
-          {/* No Links */}
-          {!project.githubUrl && !project.demoUrl && (
-            <span className="text-text-muted text-xs">Project in progress</span>
           )}
         </div>
       </div>

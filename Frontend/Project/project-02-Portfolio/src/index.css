@@ -1,5 +1,8 @@
-/* Menggunakan theme yang telah didefinisikan */
+/* Theme configuration */
 @import "./style/theme.css";
+
+/* Aktifkan dark mode menggunakan class .dark */
+@custom-variant dark (&:where(.dark, .dark *));
 
 /* Reset dan pengaturan dasar */
 @layer base {
@@ -12,24 +15,23 @@
   }
 
   body {
-    @apply bg-background text-text-primary;
-    @apply antialiased;
+    @apply bg-background text-text-primary antialiased;
     min-width: 320px;
     margin: 0;
+    transition:
+      background-color 0.3s ease,
+      color 0.3s ease;
   }
 
-  /* Menjaga gambar agar tidak overflow */
   img {
     display: block;
     max-width: 100%;
   }
 
-  /* Link tidak memiliki underline secara default */
   a {
     @apply no-underline;
   }
 
-  /* Button mengikuti font website */
   button {
     font: inherit;
     cursor: pointer;

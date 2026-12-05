@@ -1,31 +1,118 @@
 import { Link } from "react-router-dom";
+import { useGSAP } from "@gsap/react";
+import { useRef } from "react";
+import { gsap } from "../animations/gsap";
 
 export default function HeroSection() {
+  const heroRef = useRef<HTMLElement>(null);
+
+  useGSAP(
+    () => {
+      const timeline = gsap.timeline({
+        defaults: {
+          ease: "power3.out",
+        },
+      });
+
+      timeline
+        .from("[data-hero='greeting']", {
+          opacity: 0,
+          y: 25,
+          duration: 0.7,
+        })
+        .from(
+          "[data-hero='name']",
+          {
+            opacity: 0,
+            y: 35,
+            duration: 0.8,
+          },
+          "-=0.4",
+        )
+        .from(
+          "[data-hero='role'], [data-hero='description']",
+          {
+            opacity: 0,
+            y: 25,
+            duration: 0.7,
+            stagger: 0.2,
+          },
+          "-=0.4",
+        )
+        .from(
+          "[data-hero='actions']",
+          {
+            opacity: 0,
+            y: 20,
+            duration: 0.7,
+          },
+          "-=0.3",
+        )
+        .from(
+          "[data-hero='downloads']",
+          {
+            opacity: 0,
+            y: 15,
+            duration: 0.6,
+          },
+          "-=0.35",
+        )
+        .from(
+          "[data-hero='image']",
+          {
+            opacity: 0,
+            scale: 0.85,
+            duration: 1.1,
+            ease: "power2.out",
+          },
+          "-=0.9",
+        );
+    },
+    {
+      scope: heroRef,
+    },
+  );
+
   return (
-    <section className="flex min-h-[calc(100vh-80px)] items-center py-16">
+    <section
+      ref={heroRef}
+      className="flex min-h-[calc(100vh-80px)] items-center py-16"
+    >
       <div className="mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-12 px-6 md:grid-cols-2">
         {/* Introduction */}
         <div className="order-2 space-y-6 md:order-1">
-          <p className="text-brand font-medium tracking-widest uppercase">
+          <p
+            data-hero="greeting"
+            className="text-brand font-medium tracking-widest uppercase"
+          >
             Hello, I'm
           </p>
 
-          <h1 className="text-4xl leading-tight font-bold sm:text-5xl lg:text-6xl">
+          <h1
+            data-hero="name"
+            className="text-4xl leading-tight font-bold sm:text-5xl lg:text-6xl"
+          >
             Muhammad Ramdani
           </h1>
 
-          <h2 className="text-brand text-2xl font-semibold sm:text-3xl">
+          <h2
+            data-hero="role"
+            className="text-brand text-2xl font-semibold sm:text-3xl"
+          >
             Junior Full Stack Developer
           </h2>
 
-          <p className="text-text-secondary max-w-xl leading-relaxed">
+          <p
+            data-hero="description"
+            className="text-text-secondary max-w-xl leading-relaxed"
+          >
             Saya seorang lulusan Teknik Informatika yang memiliki ketertarikan
             dalam pengembangan web. Saya senang mempelajari teknologi baru,
             membangun aplikasi, dan mengembangkan kemampuan sebagai developer.
           </p>
 
           {/* Main navigation actions */}
-          <div className="flex flex-wrap gap-4">
+          <div data-hero="actions" className="flex flex-wrap gap-4">
             <Link
               to="/projects"
               className="bg-brand hover:bg-brand-hover rounded-xl px-6 py-3 font-medium text-white transition"
@@ -42,7 +129,7 @@ export default function HeroSection() {
           </div>
 
           {/* Download documents */}
-          <div className="flex flex-wrap gap-3 pt-2">
+          <div data-hero="downloads" className="flex flex-wrap gap-3 pt-2">
             <a
               href="/downloads/CV-Muhammad-Ramdani.pdf"
               download
@@ -62,9 +149,12 @@ export default function HeroSection() {
         </div>
 
         {/* Profile image */}
-        <div className="order-1 flex justify-center md:order-2 md:justify-end">
+        <div
+          data-hero="image"
+          className="order-1 flex justify-center md:order-2 md:justify-end"
+        >
           <img
-            src="images/FotoDiri.png"
+            src="/images/FotoDiri.png"
             alt="Foto Muhammad Ramdani"
             className="border-border aspect-square w-64 rounded-full border-4 object-cover shadow-2xl sm:w-80 lg:w-100"
           />

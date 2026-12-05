@@ -1,22 +1,50 @@
 @import "tailwindcss";
 
+/* Dark mode berdasarkan class */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Theme Tokens */
 @theme {
-  /* Brand */
   --color-brand: #6366f1;
   --color-brand-hover: #4f46e5;
 
-  /* Background */
-  --color-background: #0f172a;
-  --color-surface: #1e293b;
-  --color-surface-light: #334155;
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-light: var(--surface-light);
 
-  /* Text */
-  --color-text-primary: #f8fafc;
-  --color-text-secondary: #94a3b8;
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
 
-  /* Border */
-  --color-border: #334155;
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+}
 
-  /* Accent */
-  --color-accent: #38bdf8;
+/* Light Mode */
+:root {
+  color-scheme: light;
+
+  --background: #f8fafc;
+  --surface: #ffffff;
+  --surface-light: #e2e8f0;
+
+  --text-primary: #0f172a;
+  --text-secondary: #64748b;
+
+  --border: #e2e8f0;
+  --accent: #0284c7;
+}
+
+/* Dark Mode */
+.dark {
+  color-scheme: dark;
+
+  --background: #0f172a;
+  --surface: #1e293b;
+  --surface-light: #334155;
+
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+
+  --border: #334155;
+  --accent: #38bdf8;
 }
