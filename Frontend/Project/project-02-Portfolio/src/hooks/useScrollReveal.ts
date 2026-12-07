@@ -1,6 +1,8 @@
 import { useRef } from "react";
 import { useGSAP } from "@gsap/react";
+
 import { gsap } from "../animations/gsap";
+import { scrollReveal } from "../animations/animations";
 
 interface UseScrollRevealOptions {
   y?: number;
@@ -17,12 +19,12 @@ export function useScrollReveal<T extends HTMLElement = HTMLElement>(
   const containerRef = useRef<T>(null);
 
   const {
-    y = 30,
-    duration = 0.8,
+    y = scrollReveal.y,
+    duration = scrollReveal.duration,
     delay = 0,
-    stagger = 0,
-    start = "top 85%",
-    once = true,
+    stagger = scrollReveal.stagger,
+    start = scrollReveal.start,
+    once = scrollReveal.once,
   } = options;
 
   useGSAP(

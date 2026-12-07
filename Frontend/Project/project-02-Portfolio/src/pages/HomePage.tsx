@@ -1,9 +1,9 @@
 import HeroSection from "../sections/HeroSection";
-import AboutSection from "../sections/AboutSection";
-import EducationSection from "../sections/EducationSection";
-import SkillsSection from "../sections/SkillsSection";
-import FeaturedProjectsSection from "../sections/FeaturedProjectsSection";
-import FeaturedCertificatesSection from "../sections/FeaturedCertificatesSection";
+import AboutSection from "../sections/about/AboutSection";
+import EducationSection from "../sections/education/EducationSection";
+import SkillsSection from "../sections/skills/SkillsSection";
+import ProjectsSection from "../sections/projects/ProjectsSection";
+import CertificatesSection from "../sections/certificates/CertificatesSection";
 import ContactSection from "../sections/ContactSection";
 
 export default function HomePage() {
@@ -19,9 +19,9 @@ export default function HomePage() {
 
       <SkillsSection />
 
-      <FeaturedProjectsSection />
+      <ProjectsSection />
 
-      <FeaturedCertificatesSection />
+      <CertificatesSection />
 
       <ContactSection />
     </main>
