@@ -1,32 +1,36 @@
 import { Send } from "lucide-react";
-import ContactInfo from "../components/contact/ContactInfo";
+import { useScrollReveal } from "../../hooks/useScrollReveal";
+
+import ContactInfo from "../../components/contact/ContactInfo";
+import ContactHeading from "./ContactHeading";
 
 export default function ContactSection() {
+  const sectionRef = useScrollReveal<HTMLElement>({
+    y: 30,
+    duration: 0.8,
+    stagger: 0.15,
+    start: "top 80%",
+    once: false,
+  });
+
   const email = "your.email@gmail.com";
 
   return (
-    <section id="contact" className="px-6 py-20">
+    <section
+      ref={sectionRef}
+      id="contact"
+      aria-labelledby="contact-heading"
+      className="border-border border-t px-6 py-20"
+    >
       <div className="mx-auto max-w-7xl">
-        {/* Section Heading */}
-        <div className="mb-12 text-center">
-          <p className="text-brand mb-2 text-sm font-semibold tracking-widest uppercase">
-            Get In Touch
-          </p>
+        <ContactHeading />
 
-          <h2 className="text-text text-3xl font-bold md:text-4xl">
-            Mari Terhubung
-          </h2>
-
-          <p className="text-text-muted mx-auto mt-4 max-w-2xl">
-            Punya pertanyaan, peluang kerja, atau ingin berkolaborasi? Jangan
-            ragu untuk menghubungi saya.
-          </p>
-        </div>
-
-        {/* Contact Content */}
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
           {/* Contact Message */}
-          <div className="border-border bg-surface flex flex-col justify-between rounded-2xl border p-8">
+          <div
+            data-reveal
+            className="border-border bg-surface flex flex-col justify-between rounded-2xl border p-8"
+          >
             <div>
               <span className="bg-brand/10 text-brand mb-6 flex h-14 w-14 items-center justify-center rounded-2xl">
                 <Send size={26} />
@@ -53,7 +57,9 @@ export default function ContactSection() {
           </div>
 
           {/* Contact Information */}
-          <ContactInfo />
+          <div data-reveal>
+            <ContactInfo />
+          </div>
         </div>
       </div>
     </section>

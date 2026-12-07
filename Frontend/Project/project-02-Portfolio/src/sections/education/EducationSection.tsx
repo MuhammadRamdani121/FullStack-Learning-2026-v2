@@ -9,7 +9,7 @@ export default function EducationSection() {
     duration: 0.8,
     stagger: 0.2,
     start: "top 80%",
-    once: true,
+    once: false,
   });
 
   return (

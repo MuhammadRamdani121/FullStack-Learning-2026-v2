@@ -9,7 +9,7 @@ export default function SkillsSection() {
     duration: 0.8,
     stagger: 0.15,
     start: "top 80%",
-    once: true,
+    once: false,
   });
 
   return (

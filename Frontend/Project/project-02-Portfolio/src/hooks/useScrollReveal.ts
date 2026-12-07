@@ -24,7 +24,7 @@ export function useScrollReveal<T extends HTMLElement = HTMLElement>(
     delay = 0,
     stagger = scrollReveal.stagger,
     start = scrollReveal.start,
-    once = scrollReveal.once,
+    once = false,
   } = options;
 
   useGSAP(
@@ -55,7 +55,7 @@ export function useScrollReveal<T extends HTMLElement = HTMLElement>(
             start,
             toggleActions: once
               ? "play none none none"
-              : "play none none reverse",
+              : "play reset play reset",
           },
         },
       );
