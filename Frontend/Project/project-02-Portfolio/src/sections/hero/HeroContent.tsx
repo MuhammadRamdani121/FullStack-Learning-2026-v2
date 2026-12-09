@@ -28,11 +28,12 @@ export default function HeroContent() {
         data-hero="description"
         className="text-text-secondary max-w-xl leading-relaxed"
       >
-        Lulusan Teknik Informatika Universitas Pamulang yang berfokus pada
-        pengembangan aplikasi web. Memiliki pengalaman membangun antarmuka
-        menggunakan React dan mengembangkan aplikasi dengan berbagai teknologi
-        web. Saat ini terus memperdalam kemampuan frontend dan backend untuk
-        menjadi Full Stack Developer.
+        Lulusan S1 Teknik Informatika Universitas Pamulang yang memiliki
+        ketertarikan pada pengembangan aplikasi web. Memiliki pengalaman magang
+        sebagai Web Developer dan Desktop App Developer, serta mengembangkan
+        berbagai proyek aplikasi menggunakan teknologi frontend, backend, dan
+        database. Terus belajar untuk meningkatkan kemampuan dan mengembangkan
+        solusi digital yang bermanfaat.
       </p>
 
       <div data-hero="actions" className="flex flex-wrap gap-4">
