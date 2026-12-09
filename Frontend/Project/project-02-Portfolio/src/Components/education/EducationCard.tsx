@@ -1,4 +1,5 @@
 import type { Education } from "../../types/education";
+import EducationContent from "../../sections/education/EducationContent";
 
 interface EducationCardProps {
   education: Education;
@@ -7,7 +8,6 @@ interface EducationCardProps {
 export default function EducationCard({ education }: EducationCardProps) {
   return (
     <li className="relative">
-      {/* Timeline marker */}
       <span className="border-brand bg-background absolute top-7 -left-[31px] h-3 w-3 rounded-full border-2 sm:-left-[39px]" />
 
       <article className="border-border bg-surface hover:border-brand/50 rounded-2xl border p-5 transition-colors sm:p-7">
@@ -25,9 +25,7 @@ export default function EducationCard({ education }: EducationCardProps) {
           </span>
         </div>
 
-        <p className="text-text-secondary mt-4 text-sm leading-relaxed sm:text-base">
-          {education.description}
-        </p>
+        <EducationContent description={education.description} />
       </article>
     </li>
   );

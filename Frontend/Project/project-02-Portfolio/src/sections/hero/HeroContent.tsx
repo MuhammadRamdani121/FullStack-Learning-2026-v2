@@ -28,12 +28,13 @@ export default function HeroContent() {
         data-hero="description"
         className="text-text-secondary max-w-xl leading-relaxed"
       >
-        Saya seorang lulusan Teknik Informatika yang memiliki ketertarikan dalam
-        pengembangan web. Saya senang mempelajari teknologi baru, membangun
-        aplikasi, dan mengembangkan kemampuan sebagai developer.
+        Lulusan Teknik Informatika Universitas Pamulang yang berfokus pada
+        pengembangan aplikasi web. Memiliki pengalaman membangun antarmuka
+        menggunakan React dan mengembangkan aplikasi dengan berbagai teknologi
+        web. Saat ini terus memperdalam kemampuan frontend dan backend untuk
+        menjadi Full Stack Developer.
       </p>
 
-      {/* Main navigation actions */}
       <div data-hero="actions" className="flex flex-wrap gap-4">
         <Link
           to="/projects"
@@ -50,7 +51,6 @@ export default function HeroContent() {
         </a>
       </div>
 
-      {/* Download documents */}
       <div data-hero="downloads" className="flex flex-wrap gap-3 pt-2">
         <a
           href="/downloads/CV-Muhammad-Ramdani.pdf"
