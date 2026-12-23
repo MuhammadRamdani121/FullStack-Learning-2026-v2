@@ -3,30 +3,23 @@ import { Link } from "react-router-dom";
 export default function HeroContent() {
   return (
     <div className="order-2 space-y-6 md:order-1">
-      <p
-        data-hero="greeting"
-        className="text-brand font-medium tracking-widest uppercase"
-      >
-        Hello, I'm
-      </p>
-
       <h1
         data-hero="name"
-        className="text-4xl leading-tight font-bold sm:text-5xl lg:text-6xl"
+        className="text-center text-4xl leading-tight font-bold sm:text-5xl lg:text-5xl"
       >
         Muhammad Ramdani
       </h1>
 
       <h2
         data-hero="role"
-        className="text-brand text-2xl font-semibold sm:text-3xl"
+        className="text-brand text-center text-2xl font-semibold sm:text-3xl"
       >
         Junior Full Stack Developer
       </h2>
 
       <p
         data-hero="description"
-        className="text-text-secondary max-w-xl leading-relaxed"
+        className="text-text-secondary max-w-xl text-justify leading-relaxed"
       >
         Lulusan S1 Teknik Informatika Universitas Pamulang yang memiliki
         ketertarikan pada pengembangan aplikasi web. Memiliki pengalaman magang
@@ -36,7 +29,7 @@ export default function HeroContent() {
         solusi digital yang bermanfaat.
       </p>
 
-      <div data-hero="actions" className="flex flex-wrap gap-4">
+      <div data-hero="actions" className="flex flex-wrap justify-center gap-4">
         <Link
           to="/projects"
           className="bg-brand hover:bg-brand-hover rounded-xl px-6 py-3 font-medium text-white transition"
@@ -52,7 +45,10 @@ export default function HeroContent() {
         </a>
       </div>
 
-      <div data-hero="downloads" className="flex flex-wrap gap-3 pt-2">
+      <div
+        data-hero="downloads"
+        className="flex flex-wrap justify-center gap-3 pt-2"
+      >
         <a
           href="/downloads/CV-Muhammad-Ramdani.pdf"
           download

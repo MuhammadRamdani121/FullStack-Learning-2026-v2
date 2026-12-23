@@ -3,15 +3,8 @@ import { ArrowRight } from "lucide-react";
 
 export default function ProjectsHeading() {
   return (
-    <div className="mb-12 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+    <div className="mb-12 flex flex-col justify-between gap-4 text-justify sm:flex-row sm:items-end">
       <div>
-        <span
-          data-reveal
-          className="text-brand mb-3 block text-sm font-medium tracking-[0.2em] uppercase"
-        >
-          My Work
-        </span>
-
         <h2
           data-reveal
           id="projects-heading"

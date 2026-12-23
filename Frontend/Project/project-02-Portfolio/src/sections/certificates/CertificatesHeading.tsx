@@ -3,15 +3,8 @@ import { Link } from "react-router-dom";
 
 export default function CertificatesHeading() {
   return (
-    <div className="mb-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+    <div className="mb-10 flex flex-col justify-between gap-4 text-justify sm:flex-row sm:items-end">
       <div>
-        <p
-          data-reveal
-          className="text-brand mb-2 text-sm font-semibold tracking-widest uppercase"
-        >
-          Achievements
-        </p>
-
         <h2
           data-reveal
           id="certificates-heading"

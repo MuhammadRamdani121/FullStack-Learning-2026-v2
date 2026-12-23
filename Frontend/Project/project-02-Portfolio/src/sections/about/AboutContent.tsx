@@ -6,14 +6,7 @@ export default function AboutContent({
   revealAttribute = true,
 }: AboutContentProps) {
   return (
-    <div className="space-y-6">
-      <p
-        data-reveal={revealAttribute ? "" : undefined}
-        className="text-brand font-medium tracking-widest uppercase"
-      >
-        About Me
-      </p>
-
+    <div className="space-y-6 text-justify">
       <h2
         data-reveal={revealAttribute ? "" : undefined}
         id="about-heading"

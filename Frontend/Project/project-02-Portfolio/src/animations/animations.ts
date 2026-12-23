@@ -36,7 +36,7 @@ export const staggerAnimation = {
 export const scrollReveal = {
   y: 30,
   duration: 0.8,
-  stagger: 0.15,
+  stagger: 0,
   start: "top 85%",
   once: true,
 };

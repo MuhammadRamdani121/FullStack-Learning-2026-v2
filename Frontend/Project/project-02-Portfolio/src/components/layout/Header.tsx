@@ -12,7 +12,7 @@ export default function Header() {
           className="text-text-primary text-xl font-bold"
           aria-label="Ramdani - Home"
         >
-          Ramdani<span className="text-brand">.</span>
+          Muhammad Ramdani<span className="text-brand"></span>
         </Link>
       </div>
     </header>

@@ -19,7 +19,7 @@ export default function ProjectsSection() {
       aria-labelledby="projects-heading"
       className="border-border scroll-mt-24 border-t px-6 py-20 md:px-12 lg:px-20"
     >
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-7xl text-justify">
         <ProjectsHeading />
         <FeaturedProjects />
       </div>

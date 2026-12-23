@@ -3,12 +3,13 @@ import { skillCategories } from "../../data/skills";
 
 export default function SkillsGrid() {
   return (
-    <ul
-      data-reveal
-      className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4"
-    >
+    <ul className="flex flex-wrap justify-center gap-5">
       {skillCategories.map((category) => (
-        <li key={category.id}>
+        <li
+          key={category.id}
+          className="w-full sm:w-[calc(50%-0.625rem)] lg:w-[calc(25%-0.9375rem)]"
+          data-reveal
+        >
           <SkillCard category={category} />
         </li>
       ))}

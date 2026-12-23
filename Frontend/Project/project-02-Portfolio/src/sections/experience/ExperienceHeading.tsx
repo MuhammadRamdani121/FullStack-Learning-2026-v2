@@ -1,13 +1,6 @@
 export default function ExperienceHeading() {
   return (
-    <div className="mb-12 space-y-3">
-      <p
-        data-reveal
-        className="text-brand font-medium tracking-widest uppercase"
-      >
-        Experience
-      </p>
-
+    <div className="mb-12 space-y-3 text-justify">
       <h2
         data-reveal
         id="experience-heading"

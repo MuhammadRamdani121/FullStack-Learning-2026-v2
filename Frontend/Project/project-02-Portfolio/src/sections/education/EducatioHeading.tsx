@@ -1,13 +1,6 @@
 export default function EducationHeading() {
   return (
-    <div className="mb-12 space-y-3">
-      <p
-        data-reveal
-        className="text-brand font-medium tracking-widest uppercase"
-      >
-        Education
-      </p>
-
+    <div className="mb-12 space-y-3 text-justify">
       <h2
         data-reveal
         id="education-heading"
@@ -17,8 +10,7 @@ export default function EducationHeading() {
       </h2>
 
       <p data-reveal className="text-text-secondary max-w-2xl">
-        Perjalanan pendidikan yang menjadi bagian dari proses pengembangan diri
-        dan pengetahuan saya.
+        Perjalanan pendidikan yang menjadi bagian dari proses pengembangan diri.
       </p>
     </div>
   );

@@ -1,13 +1,6 @@
 export default function ContactHeading() {
   return (
     <div className="mb-12 text-center">
-      <p
-        data-reveal
-        className="text-brand mb-2 text-sm font-semibold tracking-widest uppercase"
-      >
-        Get In Touch
-      </p>
-
       <h2
         data-reveal
         id="contact-heading"
