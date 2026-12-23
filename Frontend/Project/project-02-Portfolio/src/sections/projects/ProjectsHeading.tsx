@@ -10,11 +10,11 @@ export default function ProjectsHeading() {
           id="projects-heading"
           className="text-text text-3xl font-bold md:text-4xl"
         >
-          Featured Projects
+          Projects Skills
         </h2>
 
         <p data-reveal className="text-text-muted mt-3 max-w-xl">
-          Some projects I've built while learning and developing my skills.
+          Contoh nyata dari project saya.
         </p>
       </div>
 

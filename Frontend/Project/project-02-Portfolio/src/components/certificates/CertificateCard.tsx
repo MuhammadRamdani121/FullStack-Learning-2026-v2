@@ -1,5 +1,4 @@
-import { useState } from "react";
-import { Award, ExternalLink } from "lucide-react";
+import { ExternalLink, Download } from "lucide-react";
 import type { Certificate } from "../../types/certificate";
 
 interface CertificateCardProps {
@@ -7,24 +6,25 @@ interface CertificateCardProps {
 }
 
 export default function CertificateCard({ certificate }: CertificateCardProps) {
-  const [imageError, setImageError] = useState(false);
-
   return (
     <article className="border-border bg-surface hover:border-brand/50 flex h-full flex-col overflow-hidden rounded-2xl border transition-all duration-300 hover:-translate-y-1">
-      {/* Certificate Preview */}
+      {/* PDF Preview */}
       <figure className="bg-background relative aspect-[4/3] overflow-hidden">
-        {certificate.image && !imageError ? (
-          <img
-            src={certificate.image}
-            alt={certificate.title}
-            className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
-            onError={() => setImageError(true)}
-          />
-        ) : (
-          <div className="flex h-full w-full items-center justify-center">
-            <Award size={48} className="text-brand/60" />
-          </div>
-        )}
+        <iframe
+          src={`${certificate.pdfUrl}#toolbar=0&navpanes=0&scrollbar=0`}
+          title={certificate.title}
+          className="pointer-events-none h-full w-full border-0"
+          loading="lazy"
+        />
+
+        {/* Preview Overlay */}
+        <a
+          href={certificate.pdfUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`Lihat ${certificate.title}`}
+          className="absolute inset-0 z-10 cursor-pointer"
+        />
       </figure>
 
       {/* Certificate Information */}
@@ -39,23 +39,27 @@ export default function CertificateCard({ certificate }: CertificateCardProps) {
           <p className="text-text-muted mt-1 text-sm">{certificate.date}</p>
         </div>
 
-        {/* Credential Link */}
-        <div className="mt-5">
-          {certificate.credentialUrl ? (
-            <a
-              href={certificate.credentialUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-brand hover:bg-brand-hover inline-flex w-full items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-medium text-white transition-colors"
-            >
-              Lihat Sertifikat
-              <ExternalLink size={16} />
-            </a>
-          ) : (
-            <span className="border-border text-text-muted inline-flex w-full cursor-not-allowed items-center justify-center rounded-lg border px-4 py-2.5 text-sm">
-              Link belum tersedia
-            </span>
-          )}
+        {/* PDF Actions */}
+        <div className="mt-5 flex gap-2">
+          <a
+            href={certificate.pdfUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bg-brand hover:bg-brand-hover inline-flex flex-1 items-center justify-center gap-2 rounded-lg px-3 py-2.5 text-sm font-medium text-white transition-colors"
+          >
+            Lihat Sertifikat
+            <ExternalLink size={16} />
+          </a>
+
+          <a
+            href={certificate.pdfUrl}
+            download
+            className="border-border text-text hover:bg-background inline-flex items-center justify-center rounded-lg border px-3 py-2.5 transition-colors"
+            aria-label={`Download ${certificate.title}`}
+            title="Download PDF"
+          >
+            <Download size={18} />
+          </a>
         </div>
       </div>
     </article>

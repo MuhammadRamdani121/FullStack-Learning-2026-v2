@@ -4,7 +4,7 @@ export interface Certificate {
   title: string;
   issuer: string;
   date: string;
-  image?: string;
-  credentialUrl?: string;
+  pdfUrl: string;
+  credentialUrl: string;
   featured: boolean;
 }
