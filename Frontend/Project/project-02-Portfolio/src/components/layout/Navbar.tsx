@@ -66,7 +66,7 @@ export default function Navbar() {
         aria-label={isMenuOpen ? "Close menu" : "Open menu"}
         aria-expanded={isMenuOpen}
         onClick={() => setIsMenuOpen((prev) => !prev)}
-        className="border-border bg-surface text-text hover:bg-brand/10 flex h-10 w-10 items-center justify-center rounded-lg border transition"
+        className="border-border bg-surface text-text-primary hover:bg-surface-light flex h-10 w-10 items-center justify-center rounded-lg border transition-colors"
       >
         {isMenuOpen ? <X size={21} /> : <Menu size={21} />}
       </button>
@@ -91,8 +91,10 @@ export default function Navbar() {
             {/* Header */}
             <div className="mb-8 flex items-center justify-between">
               <div>
-                <h2 className="text-text text-lg font-semibold">Navigation</h2>
-                <p className="text-text-muted mt-1 text-xs">
+                <h2 className="text-text-primary text-lg font-semibold">
+                  Navigation
+                </h2>
+                <p className="text-text-secondary mt-1 text-xs">
                   Explore my portfolio
                 </p>
               </div>
@@ -101,7 +103,7 @@ export default function Navbar() {
                 type="button"
                 onClick={closeMenu}
                 aria-label="Close menu"
-                className="text-text-secondary hover:bg-surface flex h-10 w-10 items-center justify-center rounded-lg transition"
+                className="text-text-secondary hover:bg-surface-light flex h-10 w-10 items-center justify-center rounded-lg transition-colors"
               >
                 <X size={21} />
               </button>
@@ -109,7 +111,7 @@ export default function Navbar() {
 
             {/* Navigation Links */}
             <div>
-              <p className="text-text-muted mb-3 px-3 text-xs font-semibold tracking-wider uppercase">
+              <p className="text-text-secondary mb-3 px-3 text-xs font-semibold tracking-wider uppercase">
                 Menu
               </p>
 
@@ -126,8 +128,8 @@ export default function Navbar() {
                         className={({ isActive }) =>
                           `flex items-center gap-3 rounded-xl px-4 py-3 transition-colors ${
                             isActive
-                              ? "bg-brand/10 text-brand font-medium"
-                              : "text-text-secondary hover:bg-surface hover:text-text"
+                              ? "bg-brand text-background font-medium"
+                              : "text-text-secondary hover:bg-surface-light hover:text-text-primary"
                           }`
                         }
                       >
@@ -142,23 +144,25 @@ export default function Navbar() {
 
             {/* Appearance */}
             <div className="border-border mt-8 border-t pt-6">
-              <p className="text-text-muted mb-3 px-3 text-xs font-semibold tracking-wider uppercase">
+              <p className="text-text-secondary mb-3 px-3 text-xs font-semibold tracking-wider uppercase">
                 Appearance
               </p>
 
               <div className="bg-surface border-border flex items-center justify-between rounded-xl border p-3">
                 <div className="flex items-center gap-3">
                   {theme === "dark" ? (
-                    <Moon size={20} className="text-brand" />
+                    <Moon size={20} className="text-text-primary" />
                   ) : (
-                    <Sun size={20} className="text-brand" />
+                    <Sun size={20} className="text-text-primary" />
                   )}
 
                   <div>
-                    <p className="text-text text-sm font-medium">
+                    <p className="text-text-primary text-sm font-medium">
                       {theme === "dark" ? "Dark Mode" : "Light Mode"}
                     </p>
-                    <p className="text-text-muted text-xs">Change appearance</p>
+                    <p className="text-text-secondary text-xs">
+                      Change appearance
+                    </p>
                   </div>
                 </div>
 
@@ -170,7 +174,7 @@ export default function Navbar() {
                       ? "Switch to light mode"
                       : "Switch to dark mode"
                   }
-                  className="bg-brand hover:bg-brand-hover flex h-9 w-9 items-center justify-center rounded-lg text-white transition"
+                  className="bg-brand text-background hover:bg-brand-hover flex h-9 w-9 items-center justify-center rounded-lg transition-colors"
                 >
                   {theme === "dark" ? <Sun size={18} /> : <Moon size={18} />}
                 </button>
@@ -180,15 +184,15 @@ export default function Navbar() {
             {/* Profile Footer */}
             <div className="border-border mt-auto border-t pt-5">
               <div className="flex items-center gap-3">
-                <div className="bg-brand/10 text-brand flex h-10 w-10 items-center justify-center rounded-full">
+                <div className="bg-surface-light text-text-primary flex h-10 w-10 items-center justify-center rounded-full">
                   <Monitor size={20} />
                 </div>
 
                 <div>
-                  <p className="text-text text-sm font-semibold">
+                  <p className="text-text-primary text-sm font-semibold">
                     Muhammad Ramdani
                   </p>
-                  <p className="text-text-muted text-xs">
+                  <p className="text-text-secondary text-xs">
                     Junior Full Stack Developer
                   </p>
                 </div>

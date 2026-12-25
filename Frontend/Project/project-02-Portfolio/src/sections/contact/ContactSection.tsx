@@ -32,15 +32,15 @@ export default function ContactSection() {
             className="border-border bg-surface flex flex-col justify-between rounded-2xl border p-8"
           >
             <div>
-              <span className="bg-brand/10 text-brand mb-6 flex h-14 w-14 items-center justify-center rounded-2xl">
+              <span className="bg-surface-light text-text-primary mb-6 flex h-14 w-14 items-center justify-center rounded-2xl">
                 <Send size={26} />
               </span>
 
-              <h3 className="text-text text-2xl font-bold">
+              <h3 className="text-text-primary text-2xl font-bold">
                 Mari Diskusikan Sesuatu
               </h3>
 
-              <p className="text-text-muted mt-4 leading-relaxed">
+              <p className="text-text-secondary mt-4 leading-relaxed">
                 Saya terbuka untuk kesempatan kerja, proyek, maupun kolaborasi
                 yang dapat membantu saya berkembang sebagai Junior Full Stack
                 Developer.
@@ -49,7 +49,7 @@ export default function ContactSection() {
 
             <a
               href={`mailto:${email}?subject=${encodeURIComponent("Peluang Kerja / Kolaborasi")}`}
-              className="bg-brand hover:bg-brand-hover mt-8 inline-flex w-fit items-center gap-2 rounded-lg px-6 py-3 font-medium text-white transition-colors"
+              className="bg-brand text-background hover:bg-brand-hover mt-8 inline-flex w-fit items-center gap-2 rounded-lg px-6 py-3 font-medium transition-colors"
             >
               Hubungi Saya
               <Send size={17} />

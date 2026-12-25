@@ -21,7 +21,7 @@ export default function CertificateFilter({
       <div className="relative mx-auto w-full max-w-xl">
         <Search
           size={20}
-          className="text-text-muted absolute top-1/2 left-4 -translate-y-1/2"
+          className="text-text-secondary absolute top-1/2 left-4 -translate-y-1/2"
         />
 
         <input
@@ -29,7 +29,7 @@ export default function CertificateFilter({
           value={search}
           onChange={(event) => onSearchChange(event.target.value)}
           placeholder="Cari sertifikat..."
-          className="border-border bg-surface text-text placeholder:text-text-muted focus:border-brand w-full rounded-xl border py-3 pr-4 pl-12 transition-colors outline-none"
+          className="border-border bg-surface text-text-primary placeholder:text-text-secondary focus:border-brand w-full rounded-xl border py-3 pr-4 pl-12 transition-colors outline-none"
         />
       </div>
 
@@ -42,8 +42,8 @@ export default function CertificateFilter({
             onClick={() => onIssuerChange(issuer)}
             className={`rounded-lg border px-4 py-2 text-sm font-medium transition-colors ${
               selectedIssuer === issuer
-                ? "border-brand bg-brand text-white"
-                : "border-border bg-surface text-text-muted hover:border-brand hover:text-brand"
+                ? "border-brand bg-brand text-background"
+                : "border-border bg-surface text-text-secondary hover:border-brand hover:text-brand"
             }`}
           >
             {issuer}

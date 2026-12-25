@@ -8,12 +8,12 @@ export default function ProjectsHeading() {
         <h2
           data-reveal
           id="projects-heading"
-          className="text-text text-3xl font-bold md:text-4xl"
+          className="text-text-primary text-3xl font-bold md:text-4xl"
         >
           Projects Skills
         </h2>
 
-        <p data-reveal className="text-text-muted mt-3 max-w-xl">
+        <p data-reveal className="text-text-secondary mt-3 max-w-xl">
           Contoh nyata dari project saya.
         </p>
       </div>

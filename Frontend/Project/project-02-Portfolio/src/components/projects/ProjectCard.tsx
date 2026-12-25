@@ -32,7 +32,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
 
         {/* Category Badge */}
         <div className="absolute top-4 left-4">
-          <span className="border-border bg-background/90 text-brand rounded-full border px-3 py-1 text-xs font-medium backdrop-blur-sm">
+          <span className="border-border bg-background/90 text-text-primary rounded-full border px-3 py-1 text-xs font-medium backdrop-blur-sm">
             {project.category}
           </span>
         </div>
@@ -42,11 +42,11 @@ export default function ProjectCard({ project }: ProjectCardProps) {
       <div className="flex flex-1 flex-col gap-4 p-5">
         {/* Title & Description */}
         <div>
-          <h3 className="text-text group-hover:text-brand mb-2 line-clamp-2 min-h-[3.5rem] text-lg font-semibold transition-colors">
+          <h3 className="text-text-primary group-hover:text-brand mb-2 line-clamp-2 min-h-[3.5rem] text-lg font-semibold transition-colors">
             {project.title}
           </h3>
 
-          <p className="text-text-muted line-clamp-3 min-h-[4.5rem] text-sm leading-relaxed">
+          <p className="text-text-secondary line-clamp-3 min-h-[4.5rem] text-sm leading-relaxed">
             {project.description}
           </p>
         </div>
@@ -57,7 +57,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             {project.technologies.map((technology) => (
               <span
                 key={technology}
-                className="border-border bg-background text-text-muted rounded-md border px-2.5 py-1 text-xs"
+                className="border-border bg-background text-text-secondary rounded-md border px-2.5 py-1 text-xs"
               >
                 {technology}
               </span>
@@ -70,7 +70,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           {/* View Project */}
           <Link
             to={`/projects/${project.slug}`}
-            className="bg-brand hover:bg-brand-hover inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium text-white transition-colors"
+            className="bg-brand text-background hover:bg-brand-hover inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-colors"
           >
             Lihat Project
             <ArrowUpRight size={16} />
@@ -83,7 +83,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
               target="_blank"
               rel="noopener noreferrer"
               aria-label={`View ${project.title} on GitHub`}
-              className="border-border text-text hover:border-brand hover:text-brand inline-flex items-center gap-2 rounded-lg border px-3 py-2 text-sm font-medium transition-colors"
+              className="border-border text-text-primary hover:border-brand hover:bg-surface-light inline-flex items-center gap-2 rounded-lg border px-3 py-2 text-sm font-medium transition-colors"
             >
               <GitBranch size={16} />
               GitHub
@@ -97,7 +97,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
               target="_blank"
               rel="noopener noreferrer"
               aria-label={`Open ${project.title} live demo`}
-              className="border-border text-text hover:border-brand hover:text-brand inline-flex items-center gap-2 rounded-lg border px-3 py-2 text-sm font-medium transition-colors"
+              className="border-border text-text-primary hover:border-brand hover:bg-surface-light inline-flex items-center gap-2 rounded-lg border px-3 py-2 text-sm font-medium transition-colors"
             >
               <ExternalLink size={16} />
               Demo

@@ -30,13 +30,15 @@ export default function CertificateCard({ certificate }: CertificateCardProps) {
       {/* Certificate Information */}
       <div className="flex flex-1 flex-col p-5">
         <div className="flex-1">
-          <h3 className="text-text line-clamp-2 min-h-14 text-lg font-semibold">
+          <h3 className="text-text-primary line-clamp-2 min-h-14 text-lg font-semibold">
             {certificate.title}
           </h3>
 
-          <p className="text-text-muted mt-2 text-sm">{certificate.issuer}</p>
+          <p className="text-text-secondary mt-2 text-sm">
+            {certificate.issuer}
+          </p>
 
-          <p className="text-text-muted mt-1 text-sm">{certificate.date}</p>
+          <p className="text-text-secondary mt-1 text-sm">{certificate.date}</p>
         </div>
 
         {/* PDF Actions */}
@@ -45,7 +47,7 @@ export default function CertificateCard({ certificate }: CertificateCardProps) {
             href={certificate.pdfUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-brand hover:bg-brand-hover inline-flex flex-1 items-center justify-center gap-2 rounded-lg px-3 py-2.5 text-sm font-medium text-white transition-colors"
+            className="bg-brand text-background hover:bg-brand-hover inline-flex flex-1 items-center justify-center gap-2 rounded-lg px-3 py-2.5 text-sm font-medium transition-colors"
           >
             Lihat Sertifikat
             <ExternalLink size={16} />
@@ -54,7 +56,7 @@ export default function CertificateCard({ certificate }: CertificateCardProps) {
           <a
             href={certificate.pdfUrl}
             download
-            className="border-border text-text hover:bg-background inline-flex items-center justify-center rounded-lg border px-3 py-2.5 transition-colors"
+            className="border-border text-text-primary hover:bg-surface-light inline-flex items-center justify-center rounded-lg border px-3 py-2.5 transition-colors"
             aria-label={`Download ${certificate.title}`}
             title="Download PDF"
           >

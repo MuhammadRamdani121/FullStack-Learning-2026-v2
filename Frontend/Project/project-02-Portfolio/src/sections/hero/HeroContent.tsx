@@ -30,16 +30,18 @@ export default function HeroContent() {
       </p>
 
       <div data-hero="actions" className="flex flex-wrap justify-center gap-4">
+        {/* Primary Button */}
         <Link
           to="/projects"
-          className="bg-brand hover:bg-brand-hover rounded-xl px-6 py-3 font-medium text-white transition"
+          className="bg-brand text-background hover:bg-brand-hover rounded-xl px-6 py-3 font-medium transition-colors"
         >
           View Projects
         </Link>
 
+        {/* Secondary Button */}
         <a
           href="#contact"
-          className="border-border hover:bg-surface rounded-xl border px-6 py-3 font-medium transition"
+          className="border-border text-text-primary hover:bg-surface rounded-xl border px-6 py-3 font-medium transition-colors"
         >
           Contact Me
         </a>
@@ -52,7 +54,7 @@ export default function HeroContent() {
         <a
           href="/downloads/CV-Muhammad-Ramdani.pdf"
           download
-          className="border-border text-text-secondary hover:border-brand hover:text-brand rounded-lg border px-4 py-2 text-sm transition"
+          className="border-border text-text-secondary hover:border-brand hover:text-brand rounded-lg border px-4 py-2 text-sm transition-colors"
         >
           Download CV ↓
         </a>
@@ -60,7 +62,7 @@ export default function HeroContent() {
         <a
           href="/downloads/Portfolio-Muhammad-Ramdani.pdf"
           download
-          className="border-border text-text-secondary hover:border-brand hover:text-brand rounded-lg border px-4 py-2 text-sm transition"
+          className="border-border text-text-secondary hover:border-brand hover:text-brand rounded-lg border px-4 py-2 text-sm transition-colors"
         >
           Download Portfolio ↓
         </a>
