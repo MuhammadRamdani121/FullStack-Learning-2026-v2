@@ -13,7 +13,7 @@ export default function ContactSection() {
     once: false,
   });
 
-  const email = "your.email@gmail.com";
+  const email = "muhamadramdani121.mr60@gmail.com";
 
   return (
     <section

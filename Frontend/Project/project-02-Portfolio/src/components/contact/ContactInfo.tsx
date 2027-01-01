@@ -10,8 +10,8 @@ const contactItems = [
   {
     icon: Mail,
     label: "Email",
-    value: "your.email@gmail.com",
-    href: "mailto:your.email@gmail.com",
+    value: "muhamadramdani121.mr60@gmail.com",
+    href: "mailto:muhamadramdani121.mr60@gmail.com",
   },
   {
     icon: MapPin,
@@ -25,14 +25,14 @@ const socialLinks = [
   {
     icon: Code2,
     label: "GitHub",
-    username: "@username",
-    href: "https://github.com/username",
+    username: "@MuhammadRamdani121",
+    href: "https://github.com/MuhammadRamdani121",
   },
   {
     icon: BriefcaseBusiness,
     label: "LinkedIn",
-    username: "Your LinkedIn",
-    href: "https://linkedin.com/in/username",
+    username: "Muhammad Ramdani",
+    href: "https://www.linkedin.com/in/muhamadramdani121/",
   },
 ];
 
